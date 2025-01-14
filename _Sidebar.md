@@ -6,6 +6,7 @@
 ### 🗂️ 회의록
 
 - [[25/01/06] 팀빌딩 및 주간 계획 수립](https://github.com/boostcampwm-2024/refactor-web21-TICLE/wiki/%5B25-01-06%5D-%ED%8C%80%EB%B9%8C%EB%94%A9)
+- [[25/01/13] 멘토링 일지](https://simeunseo.notion.site/c195487c00644c9a94679da787403f4d?pvs=4)
 
 
 ### 🧩 개발일지
