@@ -29,3 +29,8 @@
 
 ### KPT 회고
 - [1주차 회고](https://simeunseo.notion.site/1-6923498055f84852bb107aaa51dece0a?pvs=4)
+
+
+### 릴리즈 노트
+
+- [1.1.0](https://github.com/boostcampwm-2024/refactor-web21-TICLE/wiki/1.1.0-(2025.1.17))
