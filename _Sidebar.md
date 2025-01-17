@@ -15,8 +15,10 @@
     - [1. 컨테이너 기술](https://www.notion.so/1-fd1c07de1e25470db9e8672554c56063?pvs=21)
     - [2. 도커와 Docker engine](https://www.notion.so/2-Docker-engine-322fa896c48e4f7c8c031a6284e0b6b9?pvs=21)
     - [3. 도커 네트워크](https://www.notion.so/3-d50b1b2c06664fdc9038af0b0b2bdc4c?pvs=21)
+    - [4. 도커 포트포워딩 시 서버 폭파 문제 해결](https://simeunseo.notion.site/4-260728e396a841718749ad2e6ab026e2?pvs=4)
 - 성하
     - [Dockerfile 캐시를 이용한 빌드 시간 단축](https://velog.io/@pi1199/Dockerfile-%EC%BA%90%EC%8B%9C%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%B9%8C%EB%93%9C-%EC%8B%9C%EA%B0%84-%EB%8B%A8%EC%B6%95)
+    - [복잡한 쿼리 최적화하기](https://velog.io/@pi1199/%EB%B3%B5%EC%9E%A1%ED%95%9C-%EC%BF%BC%EB%A6%AC-%EC%B5%9C%EC%A0%81%ED%99%94%ED%95%98%EA%B8%B0) 
 - 지은
     - [성능 테스트](https://www.notion.so/f0f1459787d1495f953ef3e9798d6dff?pvs=21)
 
