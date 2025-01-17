@@ -33,4 +33,4 @@
 
 ### 릴리즈 노트
 
-- [1.1.0](https://github.com/boostcampwm-2024/refactor-web21-TICLE/wiki/1.1.0-(2025.1.17))
+- [v1.1.0](https://github.com/boostcampwm-2024/refactor-web21-TICLE/wiki/1.1.0-(2025.1.17))
